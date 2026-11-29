@@ -228,6 +228,16 @@ def crear_app(ruta_actual=RUTA_ACTUAL, pruebas=False):
     def manual_pdf():
         return send_file(RAIZ / "docs" / "manual_usuario.pdf", mimetype="application/pdf")
 
+    @app.route("/restablecer", methods=["POST"])
+    def restablecer():
+        repo.restaurar()
+        flash("Datos del Examen Parcial N° 3 restablecidos correctamente.", "ok")
+        return redirect(request.referrer or url_for("menu"))
+
+    @app.route("/institucional")
+    def institucional():
+        return render_template("institucional.html")
+
     return app
 
 

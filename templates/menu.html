@@ -1,17 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import icono, dial %}
 {% block contenido %}
-<div class="columnas">
-  <section class="panel">
-    <h1>Menú principal</h1>
-    <ul class="pildoras">
-      {% for endpoint, numero, titulo, descripcion, ico in modulos %}
-      <li><a href="{{ url_for(endpoint) }}">{{ icono(ico) }}<span><strong>{{ titulo }}</strong><small>{{ descripcion }}</small></span><b class="badge">{{ numero }}</b>{{ icono('chevron') }}</a></li>
-      {% endfor %}
-      <li><a href="/manual">{{ icono('manual') }}<span><strong>Manual de uso</strong><small>Guía de 3 páginas</small></span>{{ icono('chevron') }}</a></li>
-    </ul>
-  </section>
-
+<div class="columnas" style="grid-template-columns: 1fr;">
   <section class="panel ancho">
     <h2>Resumen 2025</h2>
     <div class="widget widget-dial">
