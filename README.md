@@ -2,7 +2,8 @@
 
 Aplicación web interactiva en **Flask** para el análisis financiero de **Industrias Plásticas Altamira, S.A.** (2024–2025), desarrollada para la asignatura **8402 - Administración Financiera** (UTP · FISC).
 
-![Menú y Dashboard](docs/img/menu-principal.png)
+![Menú y Dashboard](<img width="1852" height="906" alt="image" src="https://github.com/user-attachments/assets/de73dfac-69c8-4b41-bea3-955e40864436" />
+)
 
 ## Arquitectura y Módulos
 - **Dashboard (`/`):** Resumen ejecutivo 2025, semáforo de las 13 razones, KPIs y validación contra 2024.
